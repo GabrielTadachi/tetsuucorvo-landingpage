@@ -18,9 +18,29 @@ export const canilDosCondenados: Work = {
     authorButtonLabel: 'Sobre o autor',
   },
 
-  rating: 4.8,
-  reviewCount: 19,
+  rating: 4.1,
+  reviewCount: 42,
   reviews: [
+    {
+      title: 'Uma leitura intensa e difícil de largar',
+      rating: 5,
+      body: 'Foi uma leitura rápida, envolvente e cheia de tensão. Comecei sem saber exatamente o que esperar e, quando percebi, já estava completamente presa à história, querendo descobrir onde tudo iria parar. A mistura de suspense, drama familiar, violência e elementos sobrenaturais funcionou muito bem. Os segredos do passado, os conflitos entre os personagens e a sensação constante de perigo deixam a narrativa movimentada e despertam a curiosidade a cada capítulo. Gostei muito da experiência e fiquei surpresa com a forma como a história conseguiu me prender até o final. Para quem gosta de thrillers sombrios com sobrenatural, é uma ótima indicação.',
+    },
+    {
+      title: 'Uma opção perfeita para a Spooky Season!',
+      rating: 5,
+      body: 'Canil dos Condenados é aquele livro curtinho que te pega logo de cara! A capa já promete tudo com a silhueta de uma sombra, mas a história vai além: ela explora uma maldição hereditária que persegue uma família de geração em geração. Existe um mal que os atormenta, e por mais que eles tentem escapar ou quebrar o ciclo, parece que o destino de todos já foi selado. Apesar de ser um livro bem rápido de ler, a sensação de impotência e o clima tenso em algumas partes me deram um medinho real! É angustiante ver como eles lutam contra um destino que parece completamente condenado. Em diversos momentos eu me vi super tensa com a leitura, mas é algo que torna tudo eletrizante. Você vai questionar todas as ações desse livro. Recomendo muito se você busca uma leitura dinâmica e rápida e perfeito para maratonar em uma única noite de outubro!',
+    },
+    {
+      title: 'Tensão do início ao fim',
+      rating: 5,
+      body: 'Leitura rápida e muito envolvente. O conto traz cenas de ação bem construídas, com atmosfera sombria e uma boa dose de conteúdo gráfico. Destaque ainda para os elementos da mitologia Asteca, sobre os quais grande parte da narrativa é fundamentada. Por fim, o projeto gráfico e artes são lindíssimos! Ilustrações concebidas pelo próprio autor.',
+    },
+    {
+      title: 'MARAVILHOSOOOOOO',
+      rating: 5,
+      body: 'Uma leitura surpreendente e intensa! Canil dos Condenados foi uma experiência diferente do que eu esperava. A história mistura suspense, terror, conflitos familiares, máfia e elementos sobrenaturais de uma maneira muito interessante, criando uma atmosfera sombria que prende a atenção. Gostei especialmente da forma como a relação entre os personagens vai se tornando cada vez mais complexa, mostrando como poder, ambição, lealdade e ressentimento podem transformar completamente uma família. Mesmo sendo uma leitura relativamente curta, a história consegue entregar bastante conteúdo e deixa aquela sensação de querer descobrir até onde tudo vai chegar. A ambientação também contribui muito para o clima da narrativa. Uma obra nacional diferente, ousada e que vale a pena conhecer, principalmente para quem gosta de histórias sombrias com suspense e sobrenatural.',
+    },
     {
       title: 'Uma leitura viciante',
       rating: 5,
