@@ -19,7 +19,7 @@ export const canilDosCondenados: Work = {
   },
 
   rating: 4.1,
-  reviewCount: 42,
+  reviewCount: 46,
   reviews: [
     {
       title: 'Uma leitura intensa e difícil de largar',
@@ -35,6 +35,16 @@ export const canilDosCondenados: Work = {
       title: 'Tensão do início ao fim',
       rating: 5,
       body: 'Leitura rápida e muito envolvente. O conto traz cenas de ação bem construídas, com atmosfera sombria e uma boa dose de conteúdo gráfico. Destaque ainda para os elementos da mitologia Asteca, sobre os quais grande parte da narrativa é fundamentada. Por fim, o projeto gráfico e artes são lindíssimos! Ilustrações concebidas pelo próprio autor.',
+    },
+    {
+      title: 'Um bom livro de estréia',
+      rating: 5,
+      body: 'É um conto de estreia que mostra a coragem do autor em não explicar tudo e não entregar um final açucarado, cheio de amor e floreio. O desfecho é amargo, carregado de ódio e vingança, e funciona muito bem. Confesso que fiquei com medo de estragar minha experiência, mas acabei curtindo muito a forma como São Paulo foi retratada, com todo o seu caos. A ambientação dá um peso especial à história. Recomendo para quem gosta de histórias mais sombrias e sem finais fáceis.',
+    },
+    {
+      title: 'Vim pela curiosidade, fiquei pelo caos',
+      rating: 5,
+      body: 'Terminei a leitura com uma mistura de satisfação e vontade de cobrar explicações do autor. Tem muita coisa que fica em aberto, e senti falta de algumas respostas, mas isso não me impediu de curtir a história. O final passa longe de ser feliz ou reconfortante. É amargo, tem ódio e vingança e não tenta suavizar nada para agradar ao leitor. Fiquei com receio de que isso estragasse a experiência, mas, no fim, gostei da escolha. Para uma estreia, foi uma leitura que me deixou curioso pelo que vem depois. Só espero que o próximo livro mate pelo menos uma parte dessa curiosidade!',
     },
     {
       title: 'MARAVILHOSOOOOOO',
